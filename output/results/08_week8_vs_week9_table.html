@@ -1,0 +1,53 @@
+<div>
+<style scoped>
+    .dataframe tbody tr th:only-of-type {
+        vertical-align: middle;
+    }
+
+    .dataframe tbody tr th {
+        vertical-align: top;
+    }
+
+    .dataframe thead th {
+        text-align: right;
+    }
+</style>
+<table border="1" class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th></th>
+      <th>圖層</th>
+      <th>第 8 週發現</th>
+      <th>第 9 週驗證結果</th>
+      <th>是否一致</th>
+      <th>說明</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <th>0</th>
+      <td>植生衝擊</td>
+      <td>第 8 週辨識出與崩塌源區相關的上游擾動與植生受損（1801.36 ha）。</td>
+      <td>ΔNDVI 門檻 -0.15 與信心分區顯示植生擾動已被驗證，高信心區為 31.2310 平...</td>
+      <td>Y</td>
+      <td>第 9 週額外提供 OA=0.791、PA=0.571、UA=1.000。</td>
+    </tr>
+    <tr>
+      <th>1</th>
+      <td>水體淹沒</td>
+      <td>第 8 週辨識到堰塞湖水體（95.72 ha），並有 0 個 Week 8 資產命中。</td>
+      <td>ΔNDWI 在套用 SCL 雲遮罩後仍支持淹水判讀，且已明確展示 phantom water...</td>
+      <td>Y</td>
+      <td>第 9 週的水體判讀較保守，因為它有明確處理未遮罩雲影造成的假訊號。</td>
+    </tr>
+    <tr>
+      <th>2</th>
+      <td>土砂／堆積區</td>
+      <td>第 8 週描繪了土石流或下游擾動範圍（977.16 ha），並有 2 個資產命中。</td>
+      <td>ΔBSI 與 ΔNDVI 信心分區顯示裸露土壤／土砂訊號與災後擾動解釋一致。</td>
+      <td>Y</td>
+      <td>第 9 週驗證了變化強度，但在物件層級上仍不如第 8 週自訂 debris mask 那麼專一。</td>
+    </tr>
+  </tbody>
+</table>
+</div>
